@@ -43,6 +43,7 @@ SUBDIRS = 			common \
 				session_mgr \
 				slot_mgr \
 				handle_mgr \
+				backup_integrity \
 				test
 
 EXTRA_DIST =			$(srcdir)/CMakeLists.txt \

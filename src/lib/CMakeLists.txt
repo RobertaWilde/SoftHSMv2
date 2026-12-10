@@ -8,6 +8,7 @@ add_subdirectory(handle_mgr)
 add_subdirectory(object_store)
 add_subdirectory(session_mgr)
 add_subdirectory(slot_mgr)
+add_subdirectory(backup_integrity)
 
 ###############################################################################
 # SoftHSMv2 Config

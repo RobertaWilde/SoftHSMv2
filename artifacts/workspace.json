@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid76715",
+  "B": "/home/dev/feedback/uid76715",
+  "sha": "968256262730134506e8f84383ad0f55d605e8c6",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "opendnssec",
+    "repo": "SoftHSMv2",
+    "sha": "968256262730134506e8f84383ad0f55d605e8c6"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "SoftHSMv2",
+    "cloneUrl": "https://github.com/RobertaWilde/SoftHSMv2.git"
+  },
+  "at": "2026-12-10T16:07:41.608Z"
+}
