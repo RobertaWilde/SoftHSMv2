@@ -211,6 +211,8 @@ AC_CONFIG_FILES([
 	src/lib/crypto/test/Makefile
 	src/lib/data_mgr/Makefile
 	src/lib/data_mgr/test/Makefile
+	src/lib/key_rotation/Makefile
+	src/lib/key_rotation/test/Makefile
 	src/lib/object_store/Makefile
 	src/lib/object_store/test/Makefile
 	src/lib/session_mgr/Makefile

@@ -39,6 +39,7 @@ libsofthsm_convarch_la_LIBADD =	$(libsofthsm2_la_LIBADD)
 SUBDIRS = 			common \
 				crypto \
 				data_mgr \
+				key_rotation \
 				object_store \
 				session_mgr \
 				slot_mgr \
